@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>惠山寺 | Huishan Temple 无锡惠山古镇</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script>
+tailwind.config = {
+    theme: { extend: {
+        colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+        fontFamily: { song: ['SimSun','serif'] }
+    } }
+}
+</script>
+<style type="text/tailwindcss">
+@layer utilities {
+    .carousel-item { transition: transform 0.6s ease-in-out; }
+    .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+    .anchor-offset { scroll-margin-top: 64px; }
+    .lang-en { display: none; }
+    html[lang="en"] .lang-zh { display: none; }
+    html[lang="en"] .lang-en { display: block; }
+}
+</style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部轮播 -->
+    <div class="relative w-full h-[420px] overflow-hidden" id="carousel">
+        <div class="flex h-full" id="carousel-wrapper">
+            <div class="carousel-item w-full h-full flex-shrink-0"><img src="./hss1.jpeg" alt="惠山寺山门实景" class="w-full h-full object-cover"></div>
+            <div class="carousel-item w-full h-full flex-shrink-0"><img src="./hss2.jpeg" alt="古华山门实景" class="w-full h-full object-cover"></div>
+            <div class="carousel-item w-full h-full flex-shrink-0"><img src="./hss4.jpeg" alt="日月池与金莲桥" class="w-full h-full object-cover"></div>
+        </div>
+        <div class="absolute inset-0 flex items-center justify-center">
+            <h1 class="text-[clamp(2rem,5vw,4rem)] text-white font-bold text-shadow text-center">
+                <span class="lang-zh">惠山寺</span>
+                <span class="lang-en block">Huishan Temple</span>
+                <div class="text-[clamp(1.2rem,2.5vw,2rem)] mt-2">
+                    <span class="lang-zh">无锡惠山古镇千年古刹</span>
+                    <span class="lang-en">A Millennium Temple of Huishan Ancient Town, Wuxi</span>
+                </div>
+            </h1>
+        </div>
+        <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/40 hover:bg-black/60 text-white w-10 h-10 rounded-full flex items-center justify-center"><i class="fa fa-angle-left text-xl"></i></button>
+        <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/40 hover:bg-black/60 text-white w-10 h-10 rounded-full flex items-center justify-center"><i class="fa fa-angle-right text-xl"></i></button>
+        <div class="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2" id="carousel-dots">
+            <span class="dot w-3 h-3 rounded-full bg-white/80 cursor-pointer"></span>
+            <span class="dot w-3 h-3 rounded-full bg-white/40 cursor-pointer"></span>
+            <span class="dot w-3 h-3 rounded-full bg-white/40 cursor-pointer"></span>
+        </div>
+    </div>
+
+    <!-- 导航 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="#intro" class="hover:text-amber-200 transition"><span class="lang-zh">首页·寺院简介</span><span class="lang-en">Intro</span></a>
+<a href="#overview" class="hover:text-amber-200 transition"><span class="lang-zh">寺院基础概况</span><span class="lang-en">Basic Overview</span></a>
+<a href="#attractions" class="hover:text-amber-200 transition"><span class="lang-zh">建筑与景点详解</span><span class="lang-en">Attractions</span></a>
+<a href="#history" class="hover:text-amber-200 transition"><span class="lang-zh">历史人文典故</span><span class="lang-en">History &amp; Allusions</span></a>
+<a href="#zen" class="hover:text-amber-200 transition"><span class="lang-zh">禅文化与传承</span><span class="lang-en">Zen Culture</span></a>
+<a href="#tour" class="hover:text-amber-200 transition"><span class="lang-zh">清帝南巡</span><span class="lang-en">Imperial Southern Tours</span></a>
+<a href="#protect" class="hover:text-amber-200 transition"><span class="lang-zh">保护修复专题</span><span class="lang-en">Conservation</span></a>
+<a href="#art" class="hover:text-amber-200 transition"><span class="lang-zh">艺术与设计价值</span><span class="lang-en">Artistic Value</span></a>
+
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">惠山寺简介</span><span class="lang-en">Introduction to Huishan Temple</span></h2>
+            <div class="bg-white p-6 rounded-lg shadow mb-8">
+                <p class="leading-relaxed lang-zh">惠山寺位于无锡惠山古镇，始建于南朝宋景平元年（423），初为历山草堂，后改华山精舍，梁大同三年（537）改建为法云禅院。唐会昌年间废，大中中重建；宋至道间赐额“普利院”，绍兴初改额“旌忠荐福寺”，元末毁于火；明永乐五年（1407）僧怀祖重建，正统间巡抚周忱等复建，万历间邹迪光修复增饰；清康熙、乾隆南巡多次临幸，寺内增建御碑亭、皇亭等，竹炉山房辟为品茶专所；咸丰十年（1860）毁于战火，仅存寺门匾额和听松石床；同治四年（1865）部分复建；2004年4月，千年古刹重建完成，正式恢复对外开放。惠山寺是江南著名禅宗道场，集寺庙、园林、泉石、经幢、祠堂于一体，也是惠山名胜的核心。</p>
+                <p class="leading-relaxed lang-en">Huishan Temple is located in the ancient town of Huishan, Wuxi. It was built in the first year of Jingping in the Southern Dynasty (423). It was originally a Lishan Cottage and later renamed Huashan Hermitage. In the third year of Liang Datong (537), it was converted to Fayun Zen Temple. It was abandoned in the Huichang era of Tang and rebuilt in the Dazhong period; granted the name “Puli Yuan” in the Zhidao era of Song, and renamed “Jingzhong Jianfu Temple” in the early Shaoxing era, then burned down at the end of Yuan Dynasty. In the fifth year of Yongle (1407) of Ming, Monk Huaizu rebuilt it; Zhou Chen and others restored it in the Zhengtong era, and Zou Diguang renovated and embellished it in the Wanli era. During Kangxi and Qianlong’s southern tours in Qing Dynasty, imperial stele pavilions and imperial halls were added, and the Bamboo-Stove Mountain House was made a special tea-tasting venue. In the tenth year of Xianfeng (1860) it was destroyed by war, leaving only the gate plaque and the Listening Pine Stone Bed. Partial reconstruction was carried out in 1865; in April 2004 the reconstruction of this millennium-old temple was completed and it reopened to the public. As a renowned Chan Buddhist site in Jiangnan, Huishan Temple integrates temples, gardens, springs, stone sutra pillars and ancestral halls, forming the core of Huishan scenic heritage.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 id="mapClickTitle" class="text-xl font-bold mb-3 text-tea cursor-pointer hover:text-tea/70"><i class="fa fa-map-o mr-2"></i><span class="lang-zh">导览地图（点击放大查看）</span><span class="lang-en">Tour Map (Click to enlarge)</span></h3>
+                    <div id="mapClickWrap" class="h-64 bg-stone-100 rounded overflow-hidden cursor-pointer">
+                        <img src="./dl.jpeg" onerror="this.onerror=null;this.src='./dl.jepg';" alt="惠山寺导览地图" class="w-full h-full object-contain">
+                    </div>
+                    <p class="mt-3 text-sm text-stone-600"><span class="lang-zh">游览路线：古华山门—唐宋经幢—日月池—香花桥—金莲池—天王殿—大雄殿—大同殿—不二法门—竹炉山房—天下第二泉—听松石床—御碑亭—大悲阁—云起楼等。可结合惠山古镇、锡惠公园、寄畅园一并游览。</span><span class="lang-en">Route: Ancient Huashan Gate — Tang-Song Sutra Pillars — Sun-Moon Pool — Xianghua Bridge — Golden-Lotus Pool — Heavenly King Hall — Mahavira Hall — Datong Hall — Non-Dual Gate — Bamboo-Stove Mountain House — The Second Spring under Heaven — Listening Pine Stone Bed — Imperial Stele Pavilion — Great Compassion Pavilion — Cloud-Rising Tower. It may be toured together with Huishan Ancient Town, Xihui Park and Jichang Garden.</span></p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-bold mb-3 text-tea"><i class="fa fa-bullhorn mr-2"></i><span class="lang-zh">公告栏</span><span class="lang-en">Notice Board</span></h3>
+                    <div class="space-y-4"><div><h4 class="font-semibold"><span class="lang-zh">开放时间与门票</span><span class="lang-en">Opening Hours &amp; Tickets</span></h4><p><span class="lang-zh">开放时间、门票政策以惠山古镇／锡惠公园景区公告为准。</span><span class="lang-en">Opening hours and ticket policies are subject to the on-site notices of Huishan Ancient Town / Xihui Park scenic area.</span></p></div>
+<div><h4 class="font-semibold"><span class="lang-zh">参观须知</span><span class="lang-en">Visiting Tips</span></h4><p><span class="lang-zh">文明礼佛，保护文物，勿触摸、拓印经幢与碑刻。</span><span class="lang-en">Worship respectfully and protect cultural relics. Do not touch or make rubbings on sutra pillars and stone steles.</span></p></div>
+</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 基础概况 -->
+        <section id="overview" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">寺院基础概况</span><span class="lang-en">Basic Overview of the Temple</span></h2>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">1.1 基础信息</span><span class="lang-en">1.1 Basic Information</span></h3>
+                <ul class="space-y-2"><li><span class="font-semibold lang-zh">地理位置：</span><span class="font-semibold lang-en">Geographical location:</span><span class="lang-zh">无锡惠山古镇惠山寺</span><span class="lang-en">Huishan Temple, Huishan Ancient Town, Wuxi</span></li>
+<li><span class="font-semibold lang-zh">始建年代：</span><span class="font-semibold lang-en">Founded:</span><span class="lang-zh">南朝宋景平元年（423）</span><span class="lang-en">First year of Jingping, Southern Song Dynasty (423 AD)</span></li>
+<li><span class="font-semibold lang-zh">初名：</span><span class="font-semibold lang-en">Original names:</span><span class="lang-zh">历山草堂、华山精舍</span><span class="lang-en">Lishan Cottage, Huashan Hermitage</span></li>
+<li><span class="font-semibold lang-zh">宗派：</span><span class="font-semibold lang-en">Sect:</span><span class="lang-zh">禅宗道场</span><span class="lang-en">Chan Buddhist Dharma site</span></li>
+<li><span class="font-semibold lang-zh">文保级别：</span><span class="font-semibold lang-en">Heritage level:</span><span class="lang-zh">惠山寺经幢为全国重点文物保护单位；惠山寺与寄畅园、天下第二泉庭院及石刻、惠山镇祠堂等共同构成惠山名胜核心。</span><span class="lang-en">The sutra pillars of Huishan Temple are a Major National Historical and Cultural Site. Together with Jichang Garden, the Second-Spring courtyard and stone carvings, and the Huishan-town ancestral halls, it forms the core of Huishan scenic heritage.</span></li>
+</ul>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">1.2 历史沿革</span><span class="lang-en">1.2 Historical Evolution</span></h3>
+                <p class="leading-relaxed lang-zh">惠山寺自南朝始建至清初，经历1次废寺、4次大的火灾，期间多次复建、增修和修葺，寺院位置没有改变，规模随时间不断变化。明代寺院规模和布局变化最大，使其在江南地区名声大振；清代康熙、乾隆南巡带来惠山寺发展的又一次高潮；近现代经战乱后，2004年重建开放。</p>
+                <p class="leading-relaxed lang-en">From its founding in the Southern Dynasties to the early Qing, Huishan Temple went through one closure and four major fires, and was repeatedly reconstructed, expanded and repaired, while its location remained unchanged and its scale shifted over time. Its greatest changes in scale and layout came in the Ming Dynasty, which spread its reputation across Jiangnan. The southern tours of Kangxi and Qianlong in the Qing brought another peak in its development; after modern-era wars, it was reconstructed and reopened in 2004.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">1.3 格局与主要景点</span><span class="lang-en">1.3 Layout &amp; Main Attractions</span></h3>
+                <p class="leading-relaxed lang-zh">中轴线上有古华山门、日月池、香花桥、金莲池、天王殿、大雄殿、大同殿等；两侧有唐宋经幢、听松石床、竹炉山房、天下第二泉、御碑亭、大悲阁、云起楼等。寺院与园林紧密结合，初步形成现代寺庙园林的雏形。</p>
+                <p class="leading-relaxed lang-en">Along the central axis stand Ancient Huashan Gate, Sun-Moon Pool, Xianghua Bridge, Golden-Lotus Pool, Heavenly King Hall, Mahavira Hall and Datong Hall. On both sides are the Tang-Song sutra pillars, Listening Pine Stone Bed, Bamboo-Stove Mountain House, The Second Spring under Heaven, Imperial Stele Pavilion, Great Compassion Pavilion and Cloud-Rising Tower. The temple is closely combined with gardens, forming an early prototype of the modern temple-garden complex.</p>
+            </div>
+        </section>
+
+        <!-- 景点详解 -->
+        <section id="attractions" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">建筑与景点详解</span><span class="lang-en">Detailed Explanation of Architecture and Attractions</span></h2>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.1 古华山门与唐宋经幢</span><span class="lang-en">2.1 Ancient Huashan Gate &amp; Tang-Song Sutra Pillars</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">古华山门为惠山寺山门，庄严肃穆。门内两侧存唐宋石经幢：南为唐陀罗尼经幢，建于唐乾符三年（876）；北为宋大白伞盖神咒幢，建于北宋熙宁三年（1070），系仿唐幢建造。两幢以青石构件相叠而成，形制大小基本相同，相距约10米。经幢由塔顶、塔基、塔座等构成，幢身居中，上、下各有九级，镌有经文、仰莲、云纹、狮子、坐佛等。唐幢修复前地表残高约5.16米，宋幢约5.20米，各有三级湮没地下。</p>
+                <p class="leading-relaxed lang-en mb-4">Ancient Huashan Gate serves as the solemn mountain gate of Huishan Temple. Inside on both sides stand Tang and Song stone sutra pillars: the southern one is the Tang Dharani Pillar, built in 876 AD; the northern one is the Song Great White-Umbrella Divine-Spell Pillar, built in 1070 AD, modelled after the Tang style. Stacked from bluestone members, the two pillars are nearly identical in form and size and stand about 10 meters apart. Each consists of a finial, base and pedestal, with the shaft in the centre and nine tiers above and below, carved with scriptures, upward lotuses, cloud patterns, lions and seated Buddhas. Before restoration the exposed height was about 5.16 m for the Tang pillar and 5.20 m for the Song pillar, with three tiers of each buried underground.</p>
+                <div class="grid md:grid-cols-2 gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss2.jpeg" alt="古华山门实景" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss3.jpeg" alt="唐宋石经幢" class="w-full h-full object-contain"></div></div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.2 日月池与金莲桥</span><span class="lang-en">2.2 Sun-Moon Pool &amp; Golden-Lotus Bridge</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">惠山寺门内为日月池，跨小桥而上，左右有听松、观泉二坊。金莲池一名绣塘、浣沼，中生千叶莲，旧谓服之羽化，与华州华山所产同；其花似莲而小，色微黄，香绝异。池跨石梁，右有地藏殿。</p>
+                <p class="leading-relaxed lang-en mb-4">Inside the gate lies Sun-Moon Pool, crossed by a small bridge, with the Listening-Pine and Spring-Viewing archways on left and right. Golden-Lotus Pool, also called Embroidery Pond or Huanzhao Pond, grows thousand-petal lotuses; old legends held that eating its flowers granted immortality, and the variety was said to match those of Huashan in Huazhou. Its flowers resemble lotus but are smaller, faintly yellow with a unique fragrance. A stone beam bridges the pool, with the Ksitigarbha Hall on its right.</p>
+                <div class="h-72 rounded overflow-hidden"><img src="./hss4.jpeg" alt="日月池与金莲桥" class="w-full h-full object-contain"></div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.3 大雄殿与大同殿</span><span class="lang-en">2.3 Mahavira Hall &amp; Datong Hall</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">大雄殿梁大同中作，亦名大同殿。殿内佛像金碧辉煌。乾隆南巡前，官员为方便御驾，撤掉天王殿弥勒佛像和石座；大殿旁竹炉山房内撤去弥陀像，中设御座，以供乾隆品茶。咸丰十年寺宇全毁，同治四年割寺之大雄殿以后至大悲阁止，旁及竹炉山房基址改建淮湘昭忠祠。</p>
+                <p class="leading-relaxed lang-en mb-4">Mahavira Hall was built in the Datong era of Liang, also named Datong Hall. The Buddha statues inside are resplendent in gold. Before Qianlong’s southern tour, officials removed the Maitreya statue and stone pedestal from the Heavenly King Hall for imperial convenience; the Amitabha statue in the nearby Bamboo-Stove Mountain House was removed and an imperial throne installed for Qianlong to taste tea. In the tenth year of Xianfeng the whole temple was destroyed. In the fourth year of Tongzhi, the area from Mahavira Hall to Great Compassion Pavilion, including the Bamboo-Stove Mountain House site, was rebuilt as the Huai-Xiang Martyrs Memorial Shrine.</p>
+                <div class="grid md:grid-cols-2 gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss5.jpeg" alt="大雄殿外观" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss6.jpeg" alt="大同殿殿内佛像" class="w-full h-full object-contain"></div></div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.4 听松石床</span><span class="lang-en">2.4 Listening Pine Stone Bed</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">听松石床在惠山寺佛殿前，唐皮日休诗“松子声声打石床”即此。石床一端隆起似枕，形如卧床，旁有古松。宋政和四年（1114）张回一行将石床移至松树下，并题“听松”二字于右。明正德间移置听松庵，后庵毁，复归寺内；道光十五年知县曾承显筑亭覆之。今为惠山寺重要古迹。</p>
+                <p class="leading-relaxed lang-en mb-4">The Listening Pine Stone Bed stands in front of the Buddha Hall; it is the very stone bed in Pi Rixiu’s Tang verse “pine nuts tap rhythmically against the stone bed”. One end rises like a pillow, shaped as a resting couch, once surrounded by ancient pines. In 1114 AD (Song Zhenghe 4) the stone bed was moved under a pine, with the two characters “Listening Pine” carved on its right. In the Zhengde era of Ming it was relocated to Listening Pine Hermitage; after the hermitage burned down it returned to the temple. In the fifteenth year of Daoguang, magistrate Zeng Chengxian built a pavilion to shelter it. It remains an important relic of Huishan Temple.</p>
+                <div class="h-72 rounded overflow-hidden"><img src="./hss7.jpeg" alt="听松石床古迹" class="w-full h-full object-contain"></div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.5 竹炉山房与竹炉图卷</span><span class="lang-en">2.5 Bamboo-Stove Mountain House &amp; Bamboo-Stove Scroll</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">明洪武七年（1374），惠山寺僧普真退居时在桃花坞绣岭亭故址建听松庵，庵内秋涛轩烹泉品茗。湖州竹工为性海编竹炉，规制精密，高不盈尺，上圆下方，类道家乾坤壶；王绂为绘图赋诗，时多题咏，由此开启竹炉与竹炉图卷几百年吟咏传颂的历史。成化间秦夔复归竹炉，万历二十三年邹迪光重建弥陀殿并改称竹炉山房。乾隆南巡每次至惠山，必以竹炉烹泉品茶，命匠人仿制竹炉带回北京，并补绘竹炉图卷。乾隆四十五年，竹炉图卷毁于火，乾隆御笔仿补首卷，命皇六子及弘旿、董诰分书二三四图，又出内府所藏王绂《溪山渔隐图》赐予惠山寺。</p>
+                <p class="leading-relaxed lang-en mb-4">In the seventh year of Hongwu (1374) of Ming, when Monk Puzhen retired, he built Listening Pine Hermitage on the former site of Xiuling Pavilion in Taohuawu, where the Qiutao Studio boiled spring water for tea. A bamboo craftsman from Huzhou wove an exquisitely made bamboo stove for Monk Xinghai: less than one foot high, round above and square below, resembling the Taoist heaven-earth pot. Wang Fu painted pictures and composed poems for it, and many tributes followed, opening centuries of renown for the stove and its scrolls. In Chenghua era Qin Kui returned the stove to the temple; in the 23rd year of Wanli, Zou Diguang rebuilt the Amitabha Hall and renamed it Bamboo-Stove Mountain House. On each southern tour Qianlong boiled spring tea with this stove, had copies made to bring back to Beijing, and commissioned supplementary paintings. In the 45th year of Qianlong the original scroll was destroyed by fire; Qianlong personally copied the first volume, ordered his sixth son together with Hong Wu and Dong Gao to complete volumes two to four, and presented Wang Fu’s Fisherman’s Retreat among Streams and Mountains from the imperial collection to Huishan Temple.</p>
+                <div class="h-72 rounded overflow-hidden"><img src="./hss8.jpeg" alt="明·沈贞《竹炉山房图》轴" class="w-full h-full object-contain"></div>
+                <p class="mt-3 text-sm text-stone-600"><span class="lang-zh">注：明·沈贞《竹炉山房图》轴。</span><span class="lang-en">Note: Bamboo-Stove Mountain House painting by Shen Zhen, Ming Dynasty (hanging scroll).</span></p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.6 天下第二泉</span><span class="lang-en">2.6 The Second Spring under Heaven</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">天下第二泉在惠山寺右，唐陆羽品评天下水品二十种，以惠山石泉水为第二，故又名陆子泉。泉分上、中、下三池：上池八角形，中池方形，下池长方形，石螭首吐水。二泉亭、漪澜堂与泉池结合自然山势布置。康熙南巡御书“品泉”二字，命秦松龄刻匾悬挂泉亭；乾隆南巡御赐“漪澜堂”“浣云”匾额，并多次汲泉烹茶。二泉与惠山寺共同构成惠山名胜核心。</p>
+                <p class="leading-relaxed lang-en mb-4">The Second Spring under Heaven lies to the right of Huishan Temple. Lu Yu of Tang ranked twenty famous spring-waters and rated Huishan stone-spring second, hence its alternative name Luzi Spring. It has upper, middle and lower pools: the upper octagonal, the middle square, the lower rectangular, with a stone chilong-head spouting water. The Second Spring Pavilion and Yilan Hall are laid out following the natural mountain terrain. On his southern tour Kangxi hand-wrote “Pin Quan” (Tasting Spring) and ordered Qin Songling to carve it on a plaque hung in the spring pavilion. Qianlong bestowed the plaques “Yilan Hall” and “Huan Yun”, and repeatedly drew spring water for tea. Together with Huishan Temple, the Second Spring forms the core of Huishan scenic heritage.</p>
+                <div class="grid md:grid-cols-2 gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss9.jpeg" alt="天下第二泉泉池" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss10.jpeg" alt="二泉亭与漪澜堂" class="w-full h-full object-contain"></div></div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">2.7 御碑亭、大悲阁、云起楼</span><span class="lang-en">2.7 Imperial Stele Pavilion, Great Compassion Pavilion &amp; Cloud-Rising Tower</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">乾隆南巡期间，惠山寺增建御碑亭、皇亭等建筑，竹炉山房辟为品茶专所。大悲阁自明代起即为寺院标志性建筑，巍峨耸立；云起楼在二泉右侧，康熙六年知县吴兴祚移尊贤祠于二泉右侧、若冰洞之前，并新建云起楼。</p>
+                <p class="leading-relaxed lang-en mb-4">During Qianlong’s southern tour, the Imperial Stele Pavilion and imperial halls were added to Huishan Temple, and the Bamboo-Stove Mountain House became an exclusive tea-tasting venue. Great Compassion Pavilion has stood as a landmark building since the Ming Dynasty, towering high. Cloud-Rising Tower lies to the right of the Second Spring; in the sixth year of Kangxi, magistrate Wu Xingzuo moved the Worthies Memorial Shrine to the right of the Second Spring, in front of Ruobing Cave, and built the new Cloud-Rising Tower.</p>
+                <div class="grid md:grid-cols-3 gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss11.jpeg" alt="御碑亭" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss12.jpeg" alt="大悲阁" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss13.webp" alt="云起楼" class="w-full h-full object-contain"></div></div>
+            </div>
+        </section>
+
+        <!-- 历史典故 -->
+        <section id="history" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">历史人文典故</span><span class="lang-en">Historical and Cultural Allusions</span></h2>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">3.1 名号与沿革</span><span class="lang-en">3.1 Name and Evolution</span></h3>
+                <p class="leading-relaxed lang-zh">惠山寺初为历山草堂，刘宋景平元年（423）改为华山精舍；梁大同三年（537）改号“法云禅院”；唐会昌中废，大中中重建；宋至道间赐额“普利院”，绍兴初以院赐信安郡王孟忠厚，改额“旌忠荐福寺”；元末毁；明永乐五年僧怀祖重建；清康熙二十三年南巡后，邑人周弘词力加修治，榜其上曰“圣敬式临”；乾隆间高宗南巡迭临惠麓，憩息山房，赐寺中匾联并御制诗，别为建亭立石。</p>
+                <p class="leading-relaxed lang-en">Huishan Temple began as Lishan Cottage, renamed Huashan Hermitage in 423 AD (Liu Song Jingping 1); renamed Fayun Zen Temple in 537 AD (Liang Datong 3); abandoned in Huichang of Tang and rebuilt in Dazhong era; granted the plaque “Puli Yuan” in Song Zhidao era; in early Shaoxing it was granted to Prince Meng Zhonghou of Xin’an and renamed “Jingzhong Jianfu Temple”; destroyed at the end of Yuan; rebuilt by Monk Huaizu in Ming Yongle 5. After Kangxi’s 23rd-year southern tour, local resident Zhou Hongci carried out major repairs and hung the plaque “Sheng Jing Shi Lin”. In Qianlong’s reign the emperor repeatedly visited Huishan foothills, rested in the mountain house, bestowed plaques, couplets and imperial poems, and ordered separate pavilions and steles to be erected.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">3.2 名人诗文</span><span class="lang-en">3.2 Famous Poetry and Writings</span></h3>
+                <p class="leading-relaxed lang-zh">唐人张祐《题惠山寺》写“泉声到池尽，山色上楼多”“殷勤望城市，烟外暮钟和”。李绅少年时常来惠山读书，饮二泉，认为“乃人间灵液、清鉴肌骨，漱开神虑。茶得此水，皆尽芳味也”。苏轼“独携天上小团月，来试人间第二泉”千古传诵。清康熙、乾隆南巡留下大量御制诗、匾联，其中乾隆赐惠山寺“法乳流慈”匾联：“九龙云连吉光开佛相；二泉玉泻禅味得真如。”</p>
+                <p class="leading-relaxed lang-en">Zhang You of Tang wrote in Inscription on Huishan Temple: “the spring murmur ends by the pool; mountain scenery unfolds above the tower” and “gazing earnestly toward the town, evening bells echo beyond mist”. In his youth Li Shen often studied at Huishan and drank the Second Spring, calling it “spiritual liquid of the mortal world; it cleanses flesh and bones and calms the mind; tea brewed with this water releases all its fine fragrance”. Su Shi’s line “bring alone the moon-shaped tea cake from heaven, to taste the second spring on earth” has been passed down through the ages. Kangxi and Qianlong left many imperial poems and plaques on their southern tours; among them Qianlong bestowed on Huishan Temple the plaque-couplet “Dharma-milk flows with compassion: Nine-Dragon mountains linked in clouds manifest Buddha’s radiance; Second-Spring jade-pouring waters reveal true Chan nature.”</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">3.3 皇家与民间印迹</span><span class="lang-en">3.3 Royal and Folk Traces</span></h3>
+                <ul class="list-disc pl-5 space-y-2"><li class="lang-zh">北宋徽宗政和年间，惠山泉列为贡品；清康熙、乾隆南巡每次必临二泉品茗，并留下许多御碑、匾额。</li><li class="lang-zh">民间素有“闻钟声、烦恼轻、智慧长、菩提增”的传统，惠山寺坚持每年元旦和除夕夜组织“撞吉祥钟迎新祈福”活动；正月十五组织“传灯法会”；2013年12月开展首届水陆法会。</li></ul>
+                <ul class="list-disc pl-5 space-y-2"><li class="lang-en">In the Zhenghe era of Emperor Huizong of Northern Song, Huishan spring-water was listed as an imperial tribute; on their southern tours Kangxi and Qianlong always came to taste tea by the Second Spring, leaving many imperial steles and plaques.</li><li class="lang-en">Folk tradition holds that “hearing temple bells lightens afflictions, enhances wisdom and advances Bodhi nature”. Huishan Temple holds annual Auspicious Bell-Striking ceremonies on New Year’s Day and New Year’s Eve, a Lantern-Transmitting Dharma Assembly on the 15th day of the first lunar month, and held its first Water-Land Dharma Assembly in December 2013.</li></ul>
+            </div>
+        </section>
+
+        <!-- 禅文化 -->
+        <section id="zen" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">禅文化与传承</span><span class="lang-en">Zen Culture and Heritage</span></h2>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">4.1 禅修法会</span><span class="lang-en">4.1 Meditation Assemblies</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">惠山寺每年定期举办禅修法会，让信众体验惠山寺的禅修生活。僧人在暮鼓晨钟中遵从丛林规矩与佛教仪轨，以及严格的修行要求，坚守“受戒持斋，潜心修行”的道风威仪。</p>
+                <p class="leading-relaxed lang-en mb-4">Huishan Temple holds regular meditation assemblies each year so devotees can experience its monastic Zen life. Amid evening drums and morning bells, monks follow monastic rules and Buddhist rituals under strict practice requirements, upholding the dignified ethos of observing precepts, keeping vegetarian vows and devoting wholeheartedly to cultivation.</p>
+                <div class="h-72 rounded overflow-hidden"><img src="./hss14.jpeg" alt="惠山寺禅修法会" class="w-full h-full object-contain"></div>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">4.2 传灯、撞钟、水陆法会</span><span class="lang-en">4.2 Lantern-Transmitting, Bell-Striking &amp; Water-Land Assembly</span></h3>
+                <p class="leading-relaxed lang-zh mb-4">无锡民间有正月十五观灯习俗，惠山寺每年正月十五组织具有佛教文化特色的“传灯法会”，让智慧、光明、温暖、幸福之灯传入千家万户。水陆法会是佛教最为殊胜的功德法会，惠山寺按丛林仪轨，诵经七永日，期间举行托钵化缘、上堂大斋活动。</p>
+                <p class="leading-relaxed lang-en mb-4">Wuxi locals have the lantern-viewing custom on the 15th day of the first lunar month. Each year Huishan Temple organizes the Buddhist-style Lantern-Transmitting Assembly, passing lamps of wisdom, light, warmth and happiness into thousands of households. The Water-Land Dharma Assembly ranks among Buddhism’s most meritorious ceremonies; following monastic rules, the temple recites scriptures for seven days, holding alms-bowl mendicancy and grand monastic-feast events.</p>
+                <div class="grid md:grid-cols-3 gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss15.jpeg" alt="传灯法会" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss16.jpeg" alt="撞钟祈福" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./hss17.jpeg" alt="水陆法会" class="w-full h-full object-contain"></div></div>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">4.3 书画院与佛教文化研究</span><span class="lang-en">4.3 Painting-Calligraphy Academy &amp; Buddhist-Culture Research</span></h3>
+                <p class="leading-relaxed lang-zh">惠山寺于2012年9月成立惠山寺书画院，旨在收集、整理、研究佛教界书画艺术的历史渊源，繁荣佛教艺术题材创作。2013年7月，惠山寺与江南大学人文学院共建“无锡佛教文化研究中心”，以佛教文化研究为基础，以挖掘整理惠山寺文化史料为重心，结合本地历史文化资源，扩及惠山古镇、惠山祠堂群及惠山泥人等无锡历史文化遗存研究。</p>
+                <p class="leading-relaxed lang-en">In September 2012 Huishan Temple founded its Painting and Calligraphy Academy, to collect, organize and research the historical origins of Buddhist painting and calligraphy and encourage Buddhist-themed creation. In July 2013, together with the School of Humanities of Jiangnan University, it established the “Wuxi Buddhist Culture Research Center”. Rooted in Buddhist-culture scholarship, it focuses on excavating and organizing Huishan Temple historical materials and, combined with local heritage, extends to research on Huishan Ancient Town, the Huishan ancestral-hall cluster and Huishan clay figurines.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">4.4 公益慈善与新媒体</span><span class="lang-en">4.4 Charity Works &amp; New Media</span></h3>
+                <p class="leading-relaxed lang-zh">2010年12月，惠山寺投资20余万元在无锡市北塘区惠山街道蓉湖社区创建“惠山寺居家养老服务站”；2012年捐助成立“惠山寺残疾人综合服务中心”；兴教助学、资助公益、养老救孤、支援受灾地区等活动已成为常态化公益慈善项目。惠山寺与科技公司合作建立官方网站，通过微博、QQ群、微信群进行文化传播，信众每天可收到佛教知识，提前知道大型佛事活动预告信息。</p>
+                <p class="leading-relaxed lang-en">In December 2010 Huishan Temple invested over 200,000 yuan to set up the “Huishan Temple Home Elder-Care Service Station” in Ronghu Community, Huishan Sub-district, Beitang District, Wuxi; in 2012 it funded the “Huishan Temple Comprehensive Service Center for Persons with Disabilities”. Educational sponsorship, public-welfare funding, elderly care, orphan relief and disaster-area support have become regular charitable projects. Working with tech companies, the temple maintains an official website and spreads culture via Weibo, QQ and WeChat groups; devotees receive daily Buddhist knowledge and advance notice of major Dharma events.</p>
+            </div>
+        </section>
+
+        <!-- 清帝南巡 -->
+        <section id="tour" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">清帝南巡与惠山寺</span><span class="lang-en">Qing Emperors’ Southern Tours and Huishan Temple</span></h2>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">5.1 康熙南巡</span><span class="lang-en">5.1 Kangxi’s Southern Tour</span></h3>
+                <p class="leading-relaxed lang-zh">康熙六次南巡，均在无锡驻足，前五次均至惠山。康熙二十三年首次南巡，躬幸惠山寺，酌泉于亭，遂礼佛于殿上；第二年，邑人周弘词力加修治，榜“圣敬式临”。康熙南巡作与惠山有关诗7首，御书匾联3副。康熙南巡并未改动二泉面貌，其影响主要表现在增添荣光上。</p>
+                <p class="leading-relaxed lang-en">Kangxi’s six southern tours all stopped in Wuxi, and his first five visits reached Huishan. On his first southern tour in the 23rd year of Kangxi, he visited Huishan Temple in person, drew spring water in the pavilion and worshipped the Buddha in the main hall. The next year local resident Zhou Hongci carried out large repairs and hung the plaque “Sheng Jing Shi Lin”. Kangxi composed seven poems related to Huishan and hand-wrote three sets of plaques and couplets. His tours did not alter the appearance of the Second Spring; their main influence lay in bestowing imperial prestige.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">5.2 乾隆南巡</span><span class="lang-en">5.2 Qianlong’s Southern Tour</span></h3>
+                <p class="leading-relaxed lang-zh">乾隆效仿康熙，六次南巡，每次去程和返程途中都亲临惠山，共12次，留下与惠山名胜有关的诗91首，匾联9副。乾隆十六年首次南巡，奉皇太后至秦园进早膳，幸惠山寺，作诗6首，赐惠山寺“法乳流慈”匾联。乾隆嗜茶如命，对惠山泉自然宠爱有加，十二次游赏期间仅以惠泉为主题的诗作多达28首。</p>
+                <p class="leading-relaxed lang-en">Following Kangxi’s example, Qianlong made six southern tours, visiting Huishan twelve times on both outward and return journeys, leaving 91 poems and nine plaque-couplets on Huishan heritage. On his first tour in the 16th year of Qianlong, he accompanied the Empress Dowager for breakfast at Qin Garden, visited Huishan Temple, wrote six poems and bestowed the “Fa Ru Liu Ci” plaque-couplet. A passionate tea-lover, he held Huishan spring-water in high esteem; among his twelve visits he wrote as many as 28 poems themed on Huishan spring-water alone.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">5.3 南巡修整与御赐</span><span class="lang-en">5.3 Renovations for the Tours and Imperial Gifts</span></h3>
+                <p class="leading-relaxed lang-zh">乾隆首次南巡前，无锡官员大兴土木，建营盘，修御道，惠山寺大为改观：山门外加筑照墙，中间辟圆洞，为御驾专用，墙上方正面刻“古华山门”，背面刻“胜地名泉”；日月池和金莲池石桥台阶全部去掉，改为缓坡；天王殿撤掉佛像和石座；竹炉山房内设御座。南巡之后，乾隆遗迹皆被奉若珍宝，惠山寺更受世人追捧。</p>
+                <p class="leading-relaxed lang-en">Before Qianlong’s first tour, Wuxi officials launched large-scale construction, building barracks and imperial roads, greatly transforming Huishan Temple. A screen wall with a central round gateway reserved for the imperial carriage was built outside the gate, inscribed on the front “Ancient Huashan Gate” and on the reverse “Famous Scenic Land and Divine Spring”. Stone steps of the Sun-Moon and Golden-Lotus pools were removed and replaced by gentle ramps; Buddha statues and pedestals were cleared from the Heavenly King Hall; an imperial throne was installed in the Bamboo-Stove Mountain House. After the tours, Qianlong-era relics were treasured, and Huishan Temple grew further in public renown.</p>
+            </div>
+        </section>
+
+        <!-- 保护修复 -->
+        <section id="protect" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">保护修复专题</span><span class="lang-en">Heritage Conservation and Restoration</span></h2>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">6.1 经幢修复</span><span class="lang-en">6.1 Restoration of the Sutra Pillars</span></h3>
+                <p class="leading-relaxed lang-zh">1989年11月、1990年3—5月，南京博物院受无锡市文管会委托，分两期对惠山寺石经幢实施全面加固修复。工序包括拆卸、清洗、灌浆加固、补缺粘接、作色做旧、安装复原、基础加固、宋幢位移、层间粘接、扶正、表面封护。两幢共补缺用石26块，其中唐幢14块，宋幢12块。宋幢中心点向正西位移21.9厘米，并顺时针旋转4°58′。表面封护采用SBN石质防风化涂料。修复恢复了经幢原貌，消除了倒塌隐患。</p>
+                <p class="leading-relaxed lang-en">Entrusted by the Wuxi Cultural-Relics Administration, Nanjing Museum carried out comprehensive reinforcement and restoration in two phases (November 1989; March–May 1990). Procedures included disassembly, cleaning, grouting reinforcement, gap filling and bonding, ageing-toning, reassembly, foundation consolidation, correction of the Song pillar’s displacement, inter-layer bonding, vertical realignment and surface sealing. Twenty-six replacement stones were used in total: fourteen for the Tang pillar and twelve for the Song pillar. The Song pillar’s centre had shifted 21.9 cm westward and rotated clockwise by 4°58′. SBN stone anti-weathering coating was applied to the surface. The restoration recovered the original appearance and eliminated the collapse risk.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <h3 class="text-xl font-bold mb-3"><span class="lang-zh">6.2 近现代保护与文保级别</span><span class="lang-en">6.2 Modern Protection and Heritage Designation</span></h3>
+                <p class="leading-relaxed lang-zh">建国初，祠堂被视为封建礼教而遭冲击；20世纪80年代后，地方政府与民众逐渐认识到祠堂群的历史与文化价值，开始注重保护和修复。21世纪初，寄畅园、惠山镇祠堂、天下第二泉庭院及石刻和惠山寺经幢等被列入国家重点文物保护单位。2004年4月，千年古刹惠山寺重建完成，正式恢复对外开放。2010年惠山古镇修复被评为“国家传统建筑文化保护示范工程”。</p>
+                <p class="leading-relaxed lang-en">In the early People’s Republic era ancestral halls were impacted as symbols of feudal ethics; after the 1980s local governments and the public gradually recognized their historical and cultural value and began conservation-restoration. At the start of the 21st century, Jichang Garden, Huishan-town ancestral halls, the Second Spring courtyard and stone carvings, and the Huishan Temple sutra pillars were listed as Major National Historical and Cultural Sites. In April 2004 reconstruction of the millennium-old Huishan Temple was completed and it reopened to the public. In 2010 the Huishan Ancient Town restoration was named a “National Demonstration Project for Traditional Architectural Heritage Protection”.</p>
+            </div>
+        </section>
+
+        <!-- 艺术价值 -->
+        <section id="art" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6"><span class="lang-zh">艺术与设计价值</span><span class="lang-en">Artistic and Design Value</span></h2>
+            <div class="bg-white rounded-lg shadow p-6 mb-8">
+                <p class="leading-relaxed lang-zh mb-4">惠山寺经幢艺术作为雕塑艺术的一类，其艺术语言最常用表现方式是石雕雕刻；云纹、莲纹等纹样既作装饰，又符合佛教教义。从宏观欣赏，石塔造型与寺庙配合贴切；从微观欣赏，各纹样分别具有意义，整体更具独特艺术价值。经幢艺术中的吉祥符号、隐喻表现手法、石材加工工艺、打散重构等，可为现代设计提供灵感。经幢艺术与现代设计联合，不仅能满足用户审美需求与精神寄托，还能增强产品意境美，同时更能够将经幢艺术发扬光大。</p>
+                <p class="leading-relaxed lang-en mb-4">As a branch of sculpture art, the sutra-pillar art of Huishan Temple mainly expresses itself through stone carving. Cloud and lotus patterns serve both decoration and Buddhist doctrinal symbolism. Seen macroscopically, the pillar forms harmonize well with the temple; in micro-detail each motif carries specific meaning, giving the whole ensemble distinctive artistic value. Its auspicious symbols, metaphorical techniques, stone-working craftsmanship and deconstruction-recomposition concepts can inspire modern design. Combining pillar heritage with contemporary design can satisfy aesthetic pursuit and spiritual sustenance, enhance the artistic conception of works, and further carry forward this ancient stone-carving art.</p>
+                <div class="h-80 rounded overflow-hidden"><img src="./hss18.jpeg" alt="经幢石雕纹样艺术细节" class="w-full h-full object-contain"></div>
+            </div>
+            <div class="bg-tea text-white p-6 rounded-lg shadow">
+                <p class="leading-relaxed lang-zh">结语：惠山寺不仅是佛教建筑与石雕艺术的结晶，也是惠山历史、清帝南巡与江南名胜保护培育的重要见证。</p>
+                <p class="leading-relaxed lang-en">Conclusion: Huishan Temple is not only the crystallization of Buddhist architecture and stone sculpture, but also an important witness to Huishan history, the Qing emperors’ southern tours, and the conservation and nurturing of Jiangnan scenic heritage.</p>
+                <p class="text-sm mt-3 opacity-80 lang-zh">（资料依据：所给资料中惠山寺历史、经幢艺术研究、清帝南巡与惠山名胜保护培育研究及修复技术报告整理。）</p>
+                <p class="text-sm mt-3 opacity-80 lang-en">Source: compiled from the provided materials on Huishan Temple history, sutra-pillar art research, Qing imperial southern tours, Huishan heritage conservation study and restoration technical reports.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 地图弹窗 -->
+    <div id="mapModal" class="fixed inset-0 z-[100] bg-black/85 hidden flex items-center justify-center p-4">
+        <div class="relative max-w-5xl w-full">
+            <button id="closeMapModal" class="absolute -top-10 right-0 text-white text-3xl">&times;</button>
+            <img id="modalMapImg" src="./dl.jpeg" onerror="this.onerror=null;this.src='./dl.jepg';" alt="惠山寺导览地图" class="w-full object-contain">
+        </div>
+    </div>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p><span class="lang-zh">惠山寺｜无锡惠山古镇</span><span class="lang-en">Huishan Temple | Huishan Ancient Town, Wuxi</span></p>
+        <p class="text-sm mt-2"><span class="lang-zh">仅供文化科普展示页面</span><span class="lang-en">For cultural popularization display only</span></p>
+    </footer>
+
+    <script>
+        const wrapper = document.getElementById('carousel-wrapper');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = document.querySelectorAll('.dot');
+        let index = 0; const total = 3;
+        function updateCarousel(){
+            wrapper.style.transform = `translateX(-${index*100}%)`;
+            dots.forEach((dot,i)=>{ dot.style.backgroundColor = i===index ? 'rgba(255,255,255,0.8)' : 'rgba(255,255,255,0.4)'; });
+        }
+        function next(){ index=(index+1)%total; updateCarousel(); }
+        function prev(){ index=(index-1+total)%total; updateCarousel(); }
+        nextBtn.addEventListener('click',next); prevBtn.addEventListener('click',prev);
+        dots.forEach((dot,i)=>{ dot.addEventListener('click',()=>{ index=i; updateCarousel(); }); });
+        let timer = setInterval(next,4500);
+        document.getElementById('carousel').addEventListener('mouseenter',()=>clearInterval(timer));
+        document.getElementById('carousel').addEventListener('mouseleave',()=>timer=setInterval(next,4500));
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+            anchor.addEventListener('click',function(e){
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+            });
+        });
+
+        const html=document.documentElement, btnZh=document.getElementById('btnZh'), btnEn=document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang==='zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className='px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className='px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className='px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className='px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+
+        const mapModal=document.getElementById('mapModal'), closeMapModal=document.getElementById('closeMapModal');
+        const mapClickTitle=document.getElementById('mapClickTitle'), mapClickWrap=document.getElementById('mapClickWrap');
+        function openMapModal(){ mapModal.classList.remove('hidden'); document.body.style.overflow='hidden'; }
+        function closeMapModalFunc(){ mapModal.classList.add('hidden'); document.body.style.overflow=''; }
+        mapClickTitle.addEventListener('click',openMapModal);
+        mapClickWrap.addEventListener('click',openMapModal);
+        closeMapModal.addEventListener('click',closeMapModalFunc);
+        mapModal.addEventListener('click',function(e){ if(e.target===mapModal) closeMapModalFunc(); });
+    </script>
+</body>
+</html>
