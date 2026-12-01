@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陆宣公祠｜Shrine of Lu Xuan 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">陆宣公祠</span>
+                <span class="lang-en">Shrine of Lu Xuan</span>
+            </h1>
+            
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">祠始建于宋，由迁锡始祖陆案建祠惠麓。主祀唐代贤相陆贽。明代祠毁，清康熙四十七年（1708）奉檄复建，嘉庆年间再修。祠面阔四间，三进，内有戏楼、池沼、精致小桥，保存完好，祠貌依旧。</p>
+<p class="leading-relaxed lang-zh">陆贽（754~805），字敬舆。唐代政论家、文学家，嘉兴人，大历八年（773）进士。德宗时参预机谋，甚得朝廷依重，号称“内相”。贞元八年（792），出任中书侍士郎、同平章事（宰相），敢于指陈时弊，后遭谗，贬忠州别驾。十年后被顺宗召回，诏未至，人己卒，谥“宣”。其著名的“人君立国，以民为本；整顿吏治，反贪倡廉”等治国方略，名垂青史。</p>
+                <p class="leading-relaxed lang-en">The hall was founded in the Song Dynasty at the foot of Huishan Mountain by Lu Bao,who was the ancestor when the whole family moved to Wuxi,for sacrificing primarily Lu Zhi,the virtuous prime minister in the Tang Dynasty. The hall was destroyed in the Ming Dynasty, was ordered to be reconstructed in the 47th year of Kangxi Period(1708)in the Qing Dynasty and was repaired again during Jiaging Period.The hall presents three-jin style with the width of four rooms,has theater stage,pools and delicate bridges,all of which are conserved well with the same appearance as before.</p>
+<p class="leading-relaxed lang-en">Lu Zhi(754-805),who styled himself as Jingyu,was a political commentator and litterateur of the Tang Dynasty born in jiaxing.He became a Jinshi in the 8th year of Dali Period (773), and participated in the government affairs in the years of Emperor Dezong. He was so relied on by the roval court that he was given the title of "internal prime minister".In the 8th year of Zhenyuan Period(792),he held the post of assistant minister of Gentral Secretariat and prime minister. As a brave man who dared to point out problems, he was later degraded to work in Zhongzhou because of slanderous words.After ten years,Emperor Shunzong called him back,but he sadly died before receiving the imperial edict, with the posthumous title of "Xuan"His strategy of running a state,such as the famous sentences”an emperor must found his country on the basic of people,reorganize the administration of officials.combat corruption and build a clean governmenthas gone down in history as an honor.</p>
+            </div>
+        </section>
+        
+    <section class="mb-16 anchor-offset">
+        <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+            <span class="lang-zh">祠宇留影</span>
+            <span class="lang-en">Gallery</span>
+        </h2>
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="grid  gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq13.jpeg" alt="陆宣公祠" class="w-full h-full object-contain"></div></div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">陆宣公祠｜无锡惠山古镇</span>
+            <span class="lang-en">Shrine of Lu Xuan | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

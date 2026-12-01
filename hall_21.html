@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王恩绶祠｜Wang Enshou Memorial Temple (also known as Wang Wumin Memorial Temple) 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">王恩绶祠</span>
+                <span class="lang-en">Wang Enshou Memorial Temple (also known as Wang Wumin Memorial Temple)</span>
+            </h1>
+            <div class="text-lg text-amber-100 mt-2 lang-zh">（又称王武愍祠）</div>
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">建于清同治十三年（1874年），位于无锡惠山古镇下河塘8号，占地2200平方米，分东、中、西三路四进，以廊连结。中为大门，碑亭、享堂、后堂，东路戏台、介福堂、池塘、假山，西路祠堂加后堂，冯桂芬所题写祠额砖刻及清著名外交家洪钓所撰碑记均保存完好，其庭院布局及建筑风格均具江南特色。</p>
+<p class="leading-relaxed lang-zh">祀主王恩绶（1804—1855），字乐山，号佩纶，无锡人，东晋王羲之后商，现代著名红学家、原民革中央主席王昆仑的曾祖。年幼受学于紫阳书院，喜书画，善诗文，年轻时受林则徐的赏识，被单独招入府衙读书。为人忠诚、厚道、坚毅、重行，有“笃行君子”之称。道光二十九年（1849）中举，任候选知县。咸丰五年，急赴武昌任职，时太平军已围城，有人劝其留守军中，以保将来，不听，遂用绳子缒入城中，与知府一起督兵巷战而死，卒年五十二岁。次子王燮，仆从丁贵、吴福寿皆殉职。追谥号“武愍”，准予在立功地和本籍建专祠。</p>
+                <p class="leading-relaxed lang-en">Built in the 13th year of the Tongzhi reign of the Qing Dynasty (1874), the temple is located at No. 8 Xiahetang, Huishan Ancient Town, Wuxi, covering an area of 2,200 square meters. It is divided into three routes—east, central, and west—with four successive courtyards, all linked by covered corridors. The central route comprises the main gate, a stele pavilion, the sacrificial hall, and a rear hall; the eastern route includes a stage, the Jiefu Hall, a pond, and a rockery; and the western route consists of the ancestral hall and a rear hall. The brick-carved temple plaque inscribed by Feng Guifen and the stele inscription composed by the renowned Qing diplomat Hong Jun are both well preserved. Its courtyard layout and architectural style both exhibit distinctive Jiangnan characteristics.</p>
+<p class="leading-relaxed lang-en">The commemorated figure, Wang Enshou (1804–1855), courtesy name Leshan, art name Peilun, was a native of Wuxi and a descendant of Wang Xizhi of the Eastern Jin Dynasty. He was the great-grandfather of Wang Kunlun, a renowned modern Redologist and former Chairman of the Revolutionary Committee of the Chinese Kuomintang. In his youth he studied at Ziyang Academy; he was fond of painting and calligraphy and skilled in poetry and prose. While young, he won the appreciation of Lin Zexu, who summoned him alone to study at the government office. A man of loyalty, integrity, steadfastness, and earnest action, he was known as a "gentleman of sincere conduct." He passed the provincial examination in the 29th year of the Daoguang reign (1849) and was appointed a candidate magistrate. In the 5th year of the Xianfeng reign, he hastened to take up his post at Wuchang, but by then the Taiping army had already besieged the city. When someone urged him to stay with the army outside to preserve his life for the future, he refused, and had himself lowered into the city by rope. Together with the prefect, he commanded the troops in street fighting and died in battle at the age of fifty-two. His second son, Wang Xie, and his servants Ding Gui and Wu Fushou all perished with him. He was posthumously granted the title "Wumin" (the Martial and Compassionate), and permission was granted to build dedicated temples both at the place where he distinguished himself and in his native place.</p>
+            </div>
+        </section>
+        
+    <section class="mb-16 anchor-offset">
+        <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+            <span class="lang-zh">祠宇留影</span>
+            <span class="lang-en">Gallery</span>
+        </h2>
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="grid md:grid-cols-2 gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq20.jpeg" alt="王恩绶祠" class="w-full h-full object-contain"></div><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq21.jpeg" alt="王恩绶祠" class="w-full h-full object-contain"></div></div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">王恩绶祠｜无锡惠山古镇</span>
+            <span class="lang-en">Wang Enshou Memorial Temple (also known as Wang Wumin Memorial Temple) | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

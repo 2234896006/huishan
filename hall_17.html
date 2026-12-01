@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>钱武肃王祠｜Qian Wu Su Wang Temple 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">钱武肃王祠</span>
+                <span class="lang-en">Qian Wu Su Wang Temple</span>
+            </h1>
+            
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">祀唐末五代十国时吴越国王钱鏐（852-932）.</p>
+<p class="leading-relaxed lang-zh">钱鏐，浙江临安人，是吴越国的创始人。吴越国地域曾包括浙江全境及福建福州、江苏苏州等十三州，钱鏐奉行保境安民的国策，兴修水利，发展衣桑，修筑海塘，兴建杭城，励精图治凡四十年，开创江南繁荣富庶之地，为造就“上有天堂，下有苏杭”的佳话奠定了坚实的政治、经济基础。“武肃”是谥号，意为“擅长武艺，做事严肃认真”。</p>
+<p class="leading-relaxed lang-zh">祠筹建于清雍正年间，乾隆三年（1738）由无锡举人钱兆凤、钱基等发起在现址兴建，为浙江钱氏迁锡后商各支的共同宗祠。嗣后又于道光丙戌和光绪戊戌两度扩建，建筑9处27楹，规模为当时惠山祠堂之最。1925年，钱武肃王祠毁于直奉军阀齐鲁混战。1928年，钱氏堠山支、湖头支、中丞支后商钱福炯、钱伯圭、守恒等率众集资修复了部分主要建筑。1999年，钱王祠落地整修主要建筑五王殿，殿前改建东门楼，自成院落。</p>
+<p class="leading-relaxed lang-zh">2002年，钱武肃王祠被公布为无锡市文物保护单位。</p>
+<p class="leading-relaxed lang-zh">2007年，包括钱武肃王祠在内的惠山古镇十座祠堂被公布为国家级文物保护单位。</p>
+                <p class="leading-relaxed lang-en">At the end of the Tang Dynasty, the king of Wu and Yue, Gian Liu (852-932)</p>
+<p class="leading-relaxed lang-en">Qian Liu, a native of Linan, Zhejiang Province, is the founder of Wu Yue State. Wu-Yue region once included all over Zhejiang,Fujian, Fuzhou, Jiangsu, Suzhou and other 13 states. Qian Liu pursued the national policy of keeping the territory safe for the people. He built water conservancy, developed agricultural mulberry, built seawalls, built Hangzhou, and had worked hard for forty years to create a prosperous and wealthy land in the south of the Yangtze River, providing a solid political and economic foundation for the good “paradise” story of Suzhou and Hangzhou. "Wu Su” is posthumous, meaning "good at martial arts, serious work”.</p>
+<p class="leading-relaxed lang-en">The temple was built in the Yongzheng period of Qing dynasty. Qianlong three years ago (1738) by Wuxi Masters Qian Zhaofeng, Qian Ji and so on, and was used as common ancestral hall for each branch Zhejiang Qian family moving to the tin descendant. Later in Daoguang and Guang Xu Wuxu twice extension, building 9 places 27 Jacaranda, the scale of the Huishan ancestral Hall at that time the most. In 1925, Qianwu Wang Temple was destroyed in the melee of Qilu, a warlord.In 1928, Qianshihoushan branch, Hutou branch, Zhongcheng branch descendants of Qianfudong, Qianbogui, conservancy, etc, raised funds to repair some of the main buildings. In 1999, people renovated the main building Qian Wang Temple, the five King Hall, to rebuild the East Gate in the front of the hall, making its own courtyard.</p>
+<p class="leading-relaxed lang-en">In 2002, Qian Wu Su Wang Temple was announced as the Cultural Relics Protection unit in Wuxi In 2007, ten ancestral halls of Huishan ancient town, including the Wang Temple of Qianwu,were announced as National Cultural Relics Protection units.</p>
+            </div>
+        </section>
+        
+    <section class="mb-16 anchor-offset">
+        <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+            <span class="lang-zh">祠宇留影</span>
+            <span class="lang-en">Gallery</span>
+        </h2>
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="grid  gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq17.jpeg" alt="钱武肃王祠" class="w-full h-full object-contain"></div></div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">钱武肃王祠｜无锡惠山古镇</span>
+            <span class="lang-en">Qian Wu Su Wang Temple | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

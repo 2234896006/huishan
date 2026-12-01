@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>潜庐｜Qianlu(Also known as Liugeng Thatched Cottage) 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">潜庐</span>
+                <span class="lang-en">Qianlu(Also known as Liugeng Thatched Cottage)</span>
+            </h1>
+            <div class="text-lg text-amber-100 mt-2 lang-zh">（亦名留耕草堂）</div>
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">园建于光绪八年（1882），原为清末邑人杨艺芳之别墅园林。园名出《易经》“潜龙勿用”之典。其主厅名留耕草堂。纳锡、惠两山秀色于园内，有望山楼、丛桂杆、门厅及戏台等建筑，紧凑别致。池沼、回廊、亭桥、山石、花木布局得法，清丽古朴，为清未无锡优秀别墅园林之一。</p>
+<p class="leading-relaxed lang-zh">杨艺芳（1832~1906），名宗濂、号潜斋，无锡人。咸丰末在籍治团练，后随李鸿章征战太平军、捻军，筹建北洋武备学堂，办天津自来火公司，会办上海机器织布局。1894年与其弟藕芳等筹设无锡业勤纱厂。此后担任过布政使、按察使、长芦盐运使。光绪二十七年（1901）秋，以办纱厂获赏三品京堂，督办天津顺直机器局。</p>
+                <p class="leading-relaxed lang-en">Built in the 18th year of Guangxu (1882), the garden was originally the villa garden of Yang Yifang, a man living in the late Qing Dynasty.The garden is named after the classics in the Book of Yijing. The main hall is called Liugeng Thatched Cottage. The scenery of the two mountains Xi and Hui, can be viewed in the park, together with compact and unique buildings like the Wangshan Building, the cluster of laurel poles, the entrance hall and the opera stage. Ponds, cloisters, pavilions, bridges, mountains, stones, flowers and wood are arranged in a reasonable way, beautiful and simple. It is one of the excellent villa gardens in Wuxi in the late Qing Dynasty.</p>
+<p class="leading-relaxed lang-en">Yang Yifang (1832~1906), courtesy name Zong Lian, literal name Qian Zhai, a native of Wuxi. In the end of Xianfeng, he worked in the army, and then with Li Hongzhang to fight the Taiping Army, built the Beiyang Martial Arts School, set Tianjin Fire company and Shanghai Machine Weaving Bureau. In 1894, his brother Ou Fang and him set up the Wuxi Yegin Yarn Factory, then serving as chief envoy, survey envoy and Changlu salt transport envoy. In the autumn of 1901, 27th year of Guangxu, he was awarded the third rank official and supervised the Tianjin Shunzhi Machinery Bureau.</p>
+            </div>
+        </section>
+        
+    <section class="mb-16 anchor-offset">
+        <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+            <span class="lang-zh">祠宇留影</span>
+            <span class="lang-en">Gallery</span>
+        </h2>
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="grid  gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq18.jpeg" alt="潜庐" class="w-full h-full object-contain"></div></div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">潜庐｜无锡惠山古镇</span>
+            <span class="lang-en">Qianlu(Also known as Liugeng Thatched Cottage) | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

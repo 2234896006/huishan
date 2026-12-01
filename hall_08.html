@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>过郡马祠｜Shrine of Commandery Prince Consort Guo 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">过郡马祠</span>
+                <span class="lang-en">Shrine of Commandery Prince Consort Guo</span>
+            </h1>
+            
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">祀宋郡马过孟玉。清乾隆三十八年（1773）增祀过氏后裔、明末殉节过俊民。</p>
+<p class="leading-relaxed lang-zh">宋代，王的女儿称都主，郡主的丈夫称郡马。过孟玉，淮西和州太溪村人，被徐王赵棣选为郡马，娶逍遥郡主。建炎己酉（1129），过孟玉随从宋高宗南渡，憩惠山寺白玉堂，并赋诗二首，载于《锡金续志》。郡主爱梁溪山水秀美，风俗醇厚，遂安家于无锡惠山，成为无锡过氏的迁锡始祖。清梁同书撰一联，赞过祠：胜地有佳山水；善人多贤子孙。祠内原有种德楼。2005年修葺时，保留旧屋及东璧五方乾隆年间捐资修祠的芳名碑。</p>
+                <p class="leading-relaxed lang-en">This shrine venerates Guo Mengyu, a junma (spouse of a commandery princess) of Song Dynasty in the 38th year of Qianlong Period of Qing Dynasty (1773), It expanded to include Guo Junmin, a Ming-loyalist martyr and descendant of the Guo lineage</p>
+<p class="leading-relaxed lang-en">During the Song dynasty, the husband of junzhu (imperial clan princess) was titled Commandery Prince Consort. Guo Mengyu, a native of Taixi Village, Hezhou District, Huaixi (present-day Anhui), was selected by Prince Xu Zhao Di to wed Junzhu Xiaoyao, In the 3rd year of Jianyan Period of Southern Song Dynasty (1129), Guo Mengyu accompanied Emperor Gaozong during his southward retreat, briefly residing in the White Jade Hall (Baiyu Tang) of Huishan Temple, where he composed two poems later recorded in the Xijin Xu Zhi. Enchanted by the Liangxi region's landscapes and refined customs, Princess Xiaoyao settled in Huishan with Guo Mengyu, establishing them as the founding ancestors of the Guo lineage in Wuxi. Inscribed on the shrine's pillars is a commendatory couplet of Qing Dynasty by Liang Tongshu:”A land blessed with splendid hills and streams, Noble descendants born of virtucus forebears The original Virtue Planting Tower (Zhongde Lou) once graced its grounds. During restoration in 2005, historic structures were preserved, including five commemorative stoles on the eastern wall, inscribed with names of donors who funded shrine repairs during the Peorid of Qianlong of Qing Dynasty who funded earlier renovations.</p>
+            </div>
+        </section>
+        
+    <section class="mb-16 anchor-offset">
+        <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+            <span class="lang-zh">祠宇留影</span>
+            <span class="lang-en">Gallery</span>
+        </h2>
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="grid  gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq7.jpeg" alt="过郡马祠" class="w-full h-full object-contain"></div></div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">过郡马祠｜无锡惠山古镇</span>
+            <span class="lang-en">Shrine of Commandery Prince Consort Guo | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

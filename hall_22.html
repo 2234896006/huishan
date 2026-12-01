@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王文正公祠·灵护庙｜Ancestral Shrine of Duke Wenzheng (Wang Dan) &amp; Linghu Temple 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">王文正公祠·灵护庙</span>
+                <span class="lang-en">Ancestral Shrine of Duke Wenzheng (Wang Dan) &amp; Linghu Temple</span>
+            </h1>
+            
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">清乾隆六年（1741）由裔孙奉檄建，祀宋名相王旦。灵护庙祀王氏西沙四世祖、宋封利济惠民侯王越祖，又名利济惠民侯庙，元代于城中移复于惠山。毁于咸丰兵灾，同治丁卯（1867）捐资重建。今复旧貌。</p>
+<p class="leading-relaxed lang-zh">王旦（957-1017），字子明，山东莘县人，宋太平兴国五年（980）进士，官至同中书门下平章事（宰相），在相位10余年，知人善任，任人唯贤，但从未荐举自己的亲属做官。天禧元年（1017）以病请辞，荐寇准继任。卒赠太师尚书令，封魏国公，谥“文正”。宋仁宗为其御书“全德元老”之碑，真宗亦有“朕之有文正，如天之有日，文正遇臣如龙之得水，天无日不明，龙无水不神”御题。欧阳修奉旨为其撰写碑文，苏轼为写《三槐堂铭》。</p>
+                <p class="leading-relaxed lang-en">Built in the 6th year of Qianlong Period of Qing Dynasty (1741) under imperial directive by Wang Dan's descendants, this complex honors the fourth-gen-eration ancestor of the Wang lineage from Xisha. Adjacent Linghu Temple, also known as Liji-Huiminhou Temple, venerates Wang Yuezu, the Song dynasty-deified titled "Marquis of Beneficent Welfare" (Liji Huimin-Hou). Originally situated in the city center during the Yuan dynasty, the temple was moved to Huishan, only to be destroyed during the Taiping Xingguo Period of the Qing dynasty (1850-1864). Restored in the year of Dingmao of Tongzhi Period of Qing Dynasty (1867) through public donations, it has now regained its original appearance.</p>
+<p class="leading-relaxed lang-en">Wang Dan (957-1017), styled Ziming and born in Shenxian, Shandong, rose to jinshi (imperial scholar) title in the 5th year of Taiping Xingguo Period of Song Dynasty (980). Serving as Grand Councilor (Tong Zhongshu Menxia Pingzhangshi) for over a decade, he governed with discernment, meritoriously promoting talents regardless of personal relations. In the 1st year of Tianxi reign (1017), he resigned due to illness and recommended Kou Zhun as his successor. Posthumously honored as Grand Preceptor (Taishi), Minister of Works (Shangshu Ling), and Duke of Wei (Weiguo Gong), he received the posthumous title "Wenzheng" (Cultivated Rectitude). Emperor Renzong inscribed his stele with "Peerless Elder of Complete Virtue", while Emperor Zhenzong praised him "Having Wenzheng is to me as having the sun to the heaven; Wenzheng serves me as a dragon finds water. The heaven is not bright without the sun, nor can a dragon show its divine power without water". Ouyang Xiu authored his memorial inscription under imperial decree, and Su Shi composed the famed Ode to the Three Scholars Hall (Sanhuaitang Ming).</p>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">王文正公祠·灵护庙｜无锡惠山古镇</span>
+            <span class="lang-en">Ancestral Shrine of Duke Wenzheng (Wang Dan) &amp; Linghu Temple | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>费懿恭先生祠｜Fei Yigong Ancestral Hall 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">费懿恭先生祠</span>
+                <span class="lang-en">Fei Yigong Ancestral Hall</span>
+            </h1>
+            
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">清道光六年（1826）商孙费琳等请建。主祀宋代乡贤费肃，祔祀南宋学者费袞、清乡贤费国暄。</p>
+<p class="leading-relaxed lang-zh">费肃，字懿恭，无锡人。宋大观三年（1109）进士，荐举秘书正字。绍兴初（1131），大臣举其贤行，召赴宋高宗行在（皇帝出行所至地方）。后抗节引不起，归隐。</p>
+<p class="leading-relaxed lang-zh">费衰，字补之，费肃孙。宋绍兴间免解进士，著有《梁溪漫志》十卷，笔记宋代政事、典章、史传考证、诗文评论及琐事传闻，第四卷专记苏轼事。</p>
+<p class="leading-relaxed lang-zh">费国暄，字子复，费肃裔孙，清顺治六年（1649）进士，官余杭知县，有德政，升部主事，以强项不屈，自劾归，民为立生祠。著有《统天易说》。</p>
+                <p class="leading-relaxed lang-en">Erected in the 6th year of Daoguang Period of Qing Dynasty (1826) during the Qing Daoguang reign through a formal petition by descendant Fei Lin, this shrine primarily venerates Fei Su (style name Yigong), a Northern Song-era literati-official from Wuxi, with auxiliary worship dedicated to his descendant Fei Gun (Southern Song scholar) and Fei Guoxuan (Qing virtuous magistrate).</p>
+<p class="leading-relaxed lang-en">Fei Su (courtesy name Yigong, 1078-1135), a Wuxi native, earned the jinshi (imperial scholar) in the3rdyear of Daguan Period of Song Dynasty(1109) under Emperor Huizong's Daguan reign and rose to Editorial Director of the Palace Library. During the early Shaoxing period (1131) of the Southern Song, court ministers lauded his moral integrity, urging his attendance at Emperor Gaozong's imperial mobile court. Defying political pressures, Fei Su renounced office and withdrew into seclusion.</p>
+<p class="leading-relaxed lang-en">His grandson Fei Gun (courtesy name Buzhi) attained the rare mianjie jinshi title, bypassing rigorous exams through ancestral prestige. Fei Gun (courtesy name Buzhi), a polymath of multifaceted erudition, compiled the Random Chronicles from Liang Creek (Liangxi Manzhi), a ten-volume notebook compiling Song administrative policies, textual critiques, and anecdotes-most notably, an entire volume meticulously documenting Su Shi's intellectual legacy.</p>
+<p class="leading-relaxed lang-en">Centuries later, Fei Guoxuan (courtesy name Zifu), an heir to Fei Su's lineage, secured the jinshi (imperial scholar) title in the 6th year of Shunzhi Period of Qing Dynasty(1649) under the Qing Shunzhi Emperor. As magistrate of Yuhang, his benevolent governance earned widespread acclaim. Upon promotion to Secretary of the Board of Justice, his steadfast refusal to collude with corrupt officials prompted a self-initiated impeachment, culminating in his resignation. The populace, moved by his unwavering integrity, erected a “living shrine” in his honor even during his lifetime. His philosophical treatise Cosmological Hermeneutics of the Yi Jing (Tongtian Yishuo) synthesized Confucian and Daoist cosmological thought.</p>
+            </div>
+        </section>
+        
+    <section class="mb-16 anchor-offset">
+        <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+            <span class="lang-zh">祠宇留影</span>
+            <span class="lang-en">Gallery</span>
+        </h2>
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="grid  gap-4"><div class="h-72 rounded overflow-hidden bg-stone-100"><img src="./ctq5.jpeg" alt="费懿恭先生祠" class="w-full h-full object-contain"></div></div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">费懿恭先生祠｜无锡惠山古镇</span>
+            <span class="lang-en">Fei Yigong Ancestral Hall | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>

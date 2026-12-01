@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浦节孝祠｜Shrine of Pu's Filial Piety and Fidelity (also called Shrine of the Heroic Lady Pu or Shrine of Pu's Chastity and Heroism) 无锡惠山古镇</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { tea: '#4A5D45', stone: '#78716c', cream: '#f8f6f0' },
+                    fontFamily: { song: ['SimSun', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+            .anchor-offset { scroll-margin-top: 64px; }
+            .lang-en { display: none; }
+            html[lang="en"] .lang-zh { display: none; }
+            html[lang="en"] .lang-en { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-song">
+    <!-- 顶部横幅 -->
+    <div class="relative w-full h-[300px] overflow-hidden bg-tea">
+        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] text-white font-bold text-shadow">
+                <span class="lang-zh">浦节孝祠</span>
+                <span class="lang-en">Shrine of Pu's Filial Piety and Fidelity (also called Shrine of the Heroic Lady Pu or Shrine of Pu's Chastity and Heroism)</span>
+            </h1>
+            <div class="text-lg text-amber-100 mt-2 lang-zh">（又名浦烈女祠/浦孝节贞烈祠）</div>
+            <p class="text-[clamp(1rem,2vw,1.3rem)] text-white/90 mt-3">
+                <span class="lang-zh">无锡惠山古镇祠堂群</span>
+                <span class="lang-en">Huishan Ancient Town Ancestral Halls, Wuxi</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- 导航栏 + 语言切换 -->
+    <nav class="sticky top-0 bg-tea text-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap gap-x-6 gap-y-2 items-center justify-center">
+            <a href="./index.html" class="hover:text-amber-200 transition"><i class="fa fa-arrow-left mr-1"></i>
+                <span class="lang-zh">祠堂总览</span>
+                <span class="lang-en">All Halls</span>
+            </a>
+            <div class="ml-4">
+                <button id="btnZh" class="px-3 py-1 rounded bg-amber-200 text-tea mr-1">中文</button>
+                <button id="btnEn" class="px-3 py-1 rounded bg-white/20">English</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-10">
+        <!-- 简介 -->
+        <section id="intro" class="mb-16 anchor-offset">
+            <h2 class="text-3xl text-tea font-bold border-l-4 border-tea pl-3 mb-6">
+                <span class="lang-zh">祠堂简介</span>
+                <span class="lang-en">Introduction</span>
+            </h2>
+            <div class="bg-white p-6 rounded-lg shadow space-y-4">
+                <p class="leading-relaxed lang-zh">祠始建于明崇祯中，由邑人马世奇建浦烈女专祠于其墓前。主祀明嘉靖间遇倭难的孝子浦邵及妻节妇过氏。清康熙年间，浦氏族人将浦烈女专祠析为两室，一祀孝子节妇，一以祀烈女，并奉檄编祭，祔祀族人中的贞节旌表者。</p>
+<p class="leading-relaxed lang-zh">浦邵，字成德，无锡人，崇古孝子之行。明嘉靖倭乱时，父浦应虞为倭所执，邵前往诘询救父，被杀。万历四十三年（1615）以孝旌。妻过氏闻夫遇难，觅得夫尸归葬。一子幼，一子娠，励志守节，赡老抚幼，茹苦持家，年八十三卒。乡里赞其为完人，节孝同光。万历间以节旌。</p>
+                <p class="leading-relaxed lang-en">This shrine was first built in the mid-Chongzhen Period of the Ming dynasty by Ma Shiqi, a local literatus, in front of the tomb to exclusively honor the heroic Lady Pu. It deifies Pu Shao and his virtuous wife Lady Guo, who perished during the Japanese pirate invasions (wokou) of the Jiajing reign. During the Kangxi reign (1662-1722), the Pu clan divided the shrine into two chambers: one for sacrifices to Pu Shao and Lady Guo, and another for heroic women of the lineage, all mandated by imperial order. Ancestral rites were codified to include clan members honored for chastity, solidifying the shrine's role as a tribute to collective virtue</p>
+<p class="leading-relaxed lang-en">Pu Shao (styled Chengde), a native of Wuxi renowned for his devotion to classical filial piety, died attempting to rescue his father Pu Yingyu, who had been captured by the pirates. In the 43th year of Wanli Period of Ming Dynasty (1615), Pu Shao was posthumously honored for filial devotion. His wife, Lady Guo, upon learning of his death, retrieved his body for burial. With one young child and another still unborn, she vowed lifelong chastity, enduring hardship to raise her children and care for elderly relatives until her death at age 83.Celebrated locally as a "flawless paragon" who embodied both filial piety and chaste fidelity, she too was honored by imperial decree during the Wanli era.</p>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="bg-tea text-white py-8 text-center">
+        <p>
+            <span class="lang-zh">浦节孝祠｜无锡惠山古镇</span>
+            <span class="lang-en">Shrine of Pu's Filial Piety and Fidelity (also called Shrine of the Heroic Lady Pu or Shrine of Pu's Chastity and Heroism) | Huishan Ancient Town, Wuxi</span>
+        </p>
+        <p class="text-sm mt-2">
+            <span class="lang-zh">仅供文化科普展示页面</span>
+            <span class="lang-en">For cultural popularization display only</span>
+        </p>
+    </footer>
+
+    <script>
+        const html = document.documentElement;
+        const btnZh = document.getElementById('btnZh');
+        const btnEn = document.getElementById('btnEn');
+        function setLang(lang){
+            if(lang === 'zh'){
+                html.setAttribute('lang','zh-CN');
+                btnZh.className = 'px-3 py-1 rounded bg-amber-200 text-tea mr-1';
+                btnEn.className = 'px-3 py-1 rounded bg-white/20';
+            }else{
+                html.setAttribute('lang','en');
+                btnEn.className = 'px-3 py-1 rounded bg-amber-200 text-tea';
+                btnZh.className = 'px-3 py-1 rounded bg-white/20 mr-1';
+            }
+        }
+        btnZh.addEventListener('click',()=>setLang('zh'));
+        btnEn.addEventListener('click',()=>setLang('en'));
+    </script>
+</body>
+</html>
